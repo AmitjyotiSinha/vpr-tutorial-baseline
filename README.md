@@ -25,15 +25,23 @@ Shows the most confident wrong matches side by side: the query, the wrongly retr
 
 The original notebook needed a few changes to run on current library versions:
 
-Clone the repo first so the evaluation, matching and datasets modules are found:
-python
-!git clone https://github.com/stschubert/VPR_Tutorial.git
+1. Clone the repo first so the evaluation, matching and datasets modules are found:
+   
+'''python
+!git clone
+https://github.com/stschubert/VPR_Tutorial.git
 %cd VPR_Tutorial
+'''
 
-Install the missing package: !pip install tensorflow_hub
-NumPy 2.x compatibility:
-np.trapz was renamed to np.trapezoid.
-int(array_element) fails on 1-element arrays, so .item() was added in evaluation/show_correct_and_wrong_matches.py.
+2. Install the missing package:
+
+'''python
+!pip install tensorflow_hub
+'''
+
+3. NumPy 2.x compatibility:
+   - 'np.trapz' was renamed to np.trapezoid.
+   - 'int(array_element)' fails on 1-element arrays, so '.item()' was added in 'evaluation/show_correct_and_wrong_matches.py'.
 # How to Run
 Open demo.ipynb in Google Colab.
 Run the setup cells above.
